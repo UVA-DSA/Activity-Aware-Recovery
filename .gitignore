@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+/cache/
+/results/
+/models/
+/framework_out/
+/eval_out/
+/Peg_Transfer/
+/Suturing/
+external/COMPASS/
+*.pt
+*.npy
+*.pkl
+*.log
