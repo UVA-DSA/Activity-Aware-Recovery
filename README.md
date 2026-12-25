@@ -238,6 +238,16 @@ here. The daVinciNet/Fusion-KV pipeline follows Qin et al. (IROS 2020 /
 ICRA 2020). The [COMPASS dataset](https://github.com/UVA-DSA/COMPASS) is
 cloned separately into `external/COMPASS` (see Installation).
 
+## Repository information and contact
+
+The [recovery controller](aar/controller.py) predicts missing commands during brief packet loss and completes the current subtask during longer outages. Use the [experiment runner](run_framework.py) to evaluate both modes.
+
+[Project page](https://uva-dsa.github.io/Recovery/) · [Published paper](https://doi.org/10.1109/TMRB.2026.3763220)
+
+For questions about the code or experiments, contact the repository maintainer.
+
+- **Seyed Hamid Reza Roodabeh** — [ydq9ag@virginia.edu](mailto:ydq9ag@virginia.edu)
+
 ## Citation
 
 ```bibtex
